@@ -430,8 +430,8 @@ def scene_rbi(cv, x, y, w, h):   # RBI building, big 6.00% board, up arrow from 
 def scene_italy(cv, x, y, w, h):  # Termini board CANCELLATO, picket, lone suitcase
     old = _clip(cv, x, y, w, h)
     cv.rect(x, y, w, h, SKY3)
-    cv.rect(x + 12, y + 6, 130, 30, INK)                             # departure board
-    draw_text_c(cv, x + 77, y + 12, 16, "CANCELLATO", RED, True)
+    cv.rect(x + 30, y + 6, 112, 30, INK)                             # departure board
+    draw_text_c(cv, x + 86, y + 12, 15, "CANCELLATO", RED, True)
     cv.rect(x + 146, y + 10, 76, 20, WHITE)                          # picket banner
     draw_text_c(cv, x + 184, y + 15, 13, "SCIOPERO", INK, True)
     cv.rect(x, y + h - 8, w, 8, (120, 118, 112))                     # platform
@@ -464,7 +464,7 @@ def scene_duterte(cv, x, y, w, h):  # senate chamber, oath, documents, 17 DEC ch
     cv.line(x + 82, y + h - 44, x + 96, y + h - 52, 3, (214, 164, 120))  # raised hand
     cv.rect(x + 120, y + h - 20, 44, 10, WHITE)                      # documents
     cv.rect(x + 124, y + h - 18, 36, 2, INK); cv.rect(x + 124, y + h - 14, 30, 2, INK)
-    chip(cv, x + 176, y + h - 22, "17 DEC", 15, TEAL, WHITE, h=16)
+    chip(cv, x + 152, y + h - 22, "17 DEC", 15, TEAL, WHITE, h=16)
     cv.clip = old
 
 
